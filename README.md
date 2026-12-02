@@ -1,16 +1,40 @@
-## Hi there 👋
+Hi, I'm Rajath! 👋
 
-<!--
-**poojaryraj72-sketch/poojaryraj72-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student at Ramaiah Institute of Technology
 
-Here are some ideas to get you started:
+💻 Interested in Software Development and Cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- MCA student with a background in BCA.
+- Interested in learning new technologies.
+- Exploring Java, Python and Web Development.
+- Building projects to improve my programming skills.
+
+🛠️ Technical Skills
+
+- Languages: Java, Python
+- Web: HTML, CSS, JavaScript, PHP
+- Database: MySQL, SQL
+- Interests: Cybersecurity, Software Development
+
+📂 Projects
+
+- College Sports Management System
+- Bus Pass Generation System
+- Expense Tracker
+
+🎯 Currently Learning
+
+- Java Programming
+- Cybersecurity
+- Data Structures and Algorithms
+
+📫 Connect with Me
+
+- GitHub: 
+- LinkedIn: 
+
+---
+
+⭐ Thanks for visiting my profile!
