@@ -34,7 +34,6 @@ Hi, I'm Rajath! 👋
 📂 Projects
 
 - College Sports Management System
-- Bus Pass Generation System
 - Expense Tracker
 
 🎯 Currently Learning
