@@ -31,10 +31,21 @@ Hi, I'm Rajath! 👋
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 
-📂 Projects
 
-- College Sports Management System
-- Expense Tracker
+📂 My Projects
+
+**1. College Sports Management System**
+- A web-based application to manage college sports events and student registrations.
+- Technologies: PHP, MySQL, HTML, CSS, JavaScript.
+
+🔗 [View Project]()
+
+**2. Expense Tracker**
+- A simple web application to track and manage daily expenses.
+- Technologies: HTML, CSS, JavaScript, Chart.js.
+
+🔗 [View Project]()
+
 
 🎯 Currently Learning
 
