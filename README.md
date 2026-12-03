@@ -42,7 +42,7 @@ Hi, I'm Rajath! 👋
 
 **2. Expense Tracker**
 - A simple web application to track and manage daily expenses.
-- Technologies: HTML, CSS, JavaScript, Chart.js.
+- Technologies: HTML, CSS, JavaScript.
 
 🔗 [View Project](https://github.com/poojaryraj72-sketch/Expense-tracker.git)
 
@@ -55,7 +55,7 @@ Hi, I'm Rajath! 👋
 
 📫 Connect with Me
 
-- GitHub: 
+- GitHub: https://github.com/poojaryraj72-sketch
 - LinkedIn: https://www.linkedin.com/in/rajath-poojary-27098a2b9
 
 ---
