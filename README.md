@@ -38,13 +38,13 @@ Hi, I'm Rajath! 👋
 - A web-based application to manage college sports events and student registrations.
 - Technologies: PHP, MySQL, HTML, CSS, JavaScript.
 
-🔗 [View Project]()
+🔗 [View Project](https://github.com/poojaryraj72-sketch/College-Sports-Management-System.git)
 
 **2. Expense Tracker**
 - A simple web application to track and manage daily expenses.
 - Technologies: HTML, CSS, JavaScript, Chart.js.
 
-🔗 [View Project]()
+🔗 [View Project](https://github.com/poojaryraj72-sketch/Expense-tracker.git)
 
 
 🎯 Currently Learning
@@ -56,7 +56,7 @@ Hi, I'm Rajath! 👋
 📫 Connect with Me
 
 - GitHub: 
-- LinkedIn: 
+- LinkedIn: https://www.linkedin.com/in/rajath-poojary-27098a2b9
 
 ---
 
