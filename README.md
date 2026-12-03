@@ -53,6 +53,16 @@ Hi, I'm Rajath! 👋
 - Cybersecurity
 - Data Structures and Algorithms
 
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=poojaryraj72-sketch&show_icons=true&theme=tokyonight)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=poojaryraj72-sketch&layout=compact&theme=tokyonight)
+
+
 📫 Connect with Me
 
 - GitHub: https://github.com/poojaryraj72-sketch
